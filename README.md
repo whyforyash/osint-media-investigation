@@ -6,6 +6,19 @@ A reproducible OSINT exercise about a fictional festival. Did 800 people attend?
 
 [Read the walkthrough](one-quote-three-posts.md) · [Open the two-page report](reports/festival-review.pdf)
 
+## Why I built this
+
+While helping a friend review real news coverage, I kept running into the same question. If three posts replay one interview, how many independent accounts do I have?
+
+I gathered links and recordings and used AI to help compare timestamped statements, check how different reports described the same claims and prepare a private 10-page review. I kept open questions separate from findings. For example, two different figures can both be accurate if they describe different transactions.
+
+| Material in the private review | What was covered |
+| --- | --- |
+| 17 Facebook posts | Audio for 16 and a screenshot with its caption for one |
+| 15 supplied YouTube links | Usable captions for 12. Automated captions can mishear names and numbers. |
+
+I kept the original sources and report private. The Python demo came afterward. AI helped generate the implementation and tests. The fictional clips let anyone check one narrow part of the method, finding repeated audio. Deciding whether a caption changes the meaning still takes human judgment.
+
 ## Reproduce the findings
 
 From this directory with Python 3.9+ and no extra packages, run
