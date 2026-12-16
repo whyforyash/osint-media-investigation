@@ -1,0 +1,5 @@
+id,fictional_channel,media,caption,spoken_metric,scope,assessment
+A,Festival desk,A.wav,Evening pass update,800 passes issued,evening show,Gate count pending
+B,Stage bulletin,B.wav,800 people attended,800 passes issued,evening show,Caption changes the metric
+C,City recap,C.wav,800 passes issued,800 passes issued,evening show,Same audio as B
+D,Gate log,D.wav,520 scans at East Gate by 8 PM,520 scans,East Gate through 20:00,Partial count only
